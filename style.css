@@ -68,8 +68,8 @@ button, input {
     color: var(--secondary);
 }
 .instagram-logo {
-    width: 55px;
-    height: 55px;
+    width: 15px;
+    height: 15px;
     object-fit: contain;
 }
 
@@ -146,22 +146,7 @@ button, input {
     gap: 10px;
 }
 
-.facebook-button {
-    height: 43px;
-    width: 100%;
-    border: none;
-    border-radius: 30px;
-    background: var(--soft);
-    color: var(--text);
-    font-size: 13px;
-    cursor: pointer;
-}
 
-.facebook-icon {
-    color: #1877f2;
-    font-weight: bold;
-    margin-right: 5px;
-}
 
 .create-button {
     height: 52px;
@@ -182,8 +167,8 @@ button, input {
 }
 
 .meta-logo {
-    width: 65px;
-    height: 22px;
+    width: 15px;
+    height: 15px;
     object-fit: contain;
 }
 
