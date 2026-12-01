@@ -3,116 +3,95 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <title>Instagram UI Preview</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <main class="page">
+<main class="page">
 
-        <header class="header">
-            <span class="language">English (US)</span>
+    <header class="header">
+        <span class="language">English (US)</span>
 
-            <div class="logo">
-                <svg viewBox="0 0 100 100" fill="none">
-                    <defs>
-                        <linearGradient id="ig" x1="10" y1="90" x2="90" y2="5">
-                            <stop offset="0%" stop-color="#FFD600"/>
-                            <stop offset="35%" stop-color="#FF3040"/>
-                            <stop offset="65%" stop-color="#D300C5"/>
-                            <stop offset="100%" stop-color="#7638FA"/>
-                        </linearGradient>
-                    </defs>
-                    <rect x="9" y="9" width="82" height="82"
-                        rx="23" stroke="url(#ig)" stroke-width="9"/>
-                    <circle cx="50" cy="50" r="19"
-                        stroke="url(#ig)" stroke-width="8"/>
-                    <circle cx="74" cy="27" r="5" fill="#D300C5"/>
-                </svg>
-            </div>
-        </header>
+        <img
+            class="instagram-logo"
+            src="./xOP_FkbMZmy.webp"
+            alt="Instagram"
+        >
+    </header>
 
-        <section class="login-section">
+    <section class="login-section">
 
-            <div class="desktop-heading">
-                Log into Instagram
-            </div>
+        <h2 class="desktop-heading">Log into Instagram</h2>
 
-            <div class="login-form">
+        <form class="login-form" onsubmit="return false">
 
-                <input
-                    type="text"
-                    placeholder="Username, email or mobile number"
-                    aria-label="Username, email or mobile number"
-                    autocomplete="off"
+            <input
+                type="text"
+                placeholder="Username, email or mobile number"
+                aria-label="Username, email or mobile number"
+                autocomplete="off"
+            >
+
+            <input
+                type="password"
+                placeholder="Password"
+                aria-label="Password"
+                autocomplete="off"
+            >
+
+            <button class="login-button" type="button">
+                Log in
+            </button>
+
+            <a href="#" class="forgot">Forgot password?</a>
+
+        </form>
+
+        <div class="extra-options">
+
+            <button class="facebook-button" type="button">
+                <span class="facebook-icon">f</span>
+                Log in with Facebook
+            </button>
+
+            <button class="create-button" type="button">
+                Create new account
+            </button>
+
+            <div class="meta">
+                <img
+                    src="./u_xNYO0VfQm.webp"
+                    alt="Meta"
+                    class="meta-logo"
                 >
-
-                <input
-                    type="password"
-                    placeholder="Password"
-                    aria-label="Password"
-                    autocomplete="off"
-                >
-
-                <button type="button" class="login-button">
-                    Log in
-                </button>
-
-                <a href="#" class="forgot">
-                    Forgot password?
-                </a>
-
             </div>
 
-            <div class="extra-options">
+        </div>
 
-                <button type="button" class="facebook-button">
-                    <span class="facebook-icon">f</span>
-                    Log in with Facebook
-                </button>
+    </section>
 
-                <button type="button" class="create-button">
-                    Create new account
-                </button>
+    <footer class="footer">
+        <nav>
+            <a href="#">Meta</a>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Jobs</a>
+            <a href="#">Help</a>
+            <a href="#">API</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Locations</a>
+            <a href="#">Instagram Lite</a>
+            <a href="#">Threads</a>
+        </nav>
 
-                <div class="meta">
-                    <span class="meta-symbol">∞</span>
-                    <span>Meta</span>
-                </div>
+        <p>English (US) · © 2026 Instagram from Meta</p>
+    </footer>
 
-            </div>
-
-            <p class="demo-note">
-                Static UI preview · No authentication
-            </p>
-
-        </section>
-
-        <footer class="footer">
-
-            <nav>
-                <a href="#">Meta</a>
-                <a href="#">About</a>
-                <a href="#">Blog</a>
-                <a href="#">Jobs</a>
-                <a href="#">Help</a>
-                <a href="#">API</a>
-                <a href="#">Privacy</a>
-                <a href="#">Terms</a>
-                <a href="#">Locations</a>
-                <a href="#">Instagram Lite</a>
-                <a href="#">Threads</a>
-            </nav>
-
-            <div class="copyright">
-                English (US) · © 2026 Instagram from Meta
-            </div>
-
-        </footer>
-
-    </main>
+</main>
 
 </body>
 </html>
