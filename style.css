@@ -1,8 +1,4 @@
 
-/* =========================
-   GLOBAL
-========================= */
-
 * {
     margin: 0;
     padding: 0;
@@ -16,8 +12,7 @@
     --text: #111111;
     --secondary: #737373;
     --border: #dedede;
-    --button: #0866e9;
-    --button-text: #ffffff;
+    --blue: #0866e9;
     --outline: #1877d2;
     --soft: #f2f3f5;
     --footer-border: #eeeeee;
@@ -31,44 +26,24 @@
         --text: #f5f5f5;
         --secondary: #a8a8a8;
         --border: #484848;
-        --button: #0866e9;
-        --button-text: #ffffff;
+        --blue: #0866e9;
         --outline: #4b9aff;
         --soft: #303030;
         --footer-border: #333333;
     }
 }
 
-html {
-    min-height: 100%;
-    background: var(--bg);
-}
-
 body {
     min-height: 100vh;
+    min-height: 100dvh;
     font-family: Arial, Helvetica, sans-serif;
     background: var(--bg);
     color: var(--text);
 }
 
-button,
-input {
+button, input {
     font: inherit;
 }
-
-button,
-a {
-    -webkit-tap-highlight-color: transparent;
-}
-
-a {
-    color: inherit;
-}
-
-
-/* =========================
-   MAIN PAGE
-========================= */
 
 .page {
     min-height: 100vh;
@@ -76,13 +51,9 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
-    position: relative;
 }
 
-
-/* =========================
-   HEADER
-========================= */
+/* Header */
 
 .header {
     width: 100%;
@@ -92,54 +63,48 @@ a {
 }
 
 .language {
-    margin-top: 26px;
+    margin-top: 18px;
+    font-size: 15px;
     color: var(--secondary);
-    font-size: 19px;
 }
 
-.logo {
-    width: 120px;
-    height: 120px;
-    margin-top: 95px;
+.instagram-logo {
+    width: 76px;
+    height: 76px;
+    object-fit: contain;
+    margin-top: 55px;
 }
 
-.logo svg {
-    width: 100%;
-    height: 100%;
-}
-
-
-/* =========================
-   LOGIN SECTION
-========================= */
+/* Login */
 
 .login-section {
     width: 100%;
-    max-width: 450px;
-    padding: 0 30px;
-    margin-top: 130px;
+    max-width: 390px;
+    padding: 0 24px;
+    margin-top: 75px;
 }
 
 .desktop-heading {
     display: none;
+    font-size: 15px;
+    margin-bottom: 16px;
 }
 
 .login-form {
-    width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 23px;
+    gap: 12px;
 }
 
 .login-form input {
     width: 100%;
-    height: 120px;
-    border: 1.5px solid var(--border);
-    border-radius: 27px;
-    padding: 0 32px;
-    font-size: 22px;
-    color: var(--text);
+    height: 65px;
+    padding: 0 19px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
     background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
     outline: none;
 }
 
@@ -153,46 +118,42 @@ a {
 }
 
 .login-button {
+    height: 52px;
     width: 100%;
-    height: 83px;
     border: none;
-    border-radius: 50px;
-    background: var(--button);
-    color: var(--button-text);
-    font-size: 28px;
-    font-weight: 500;
+    border-radius: 40px;
+    background: var(--blue);
+    color: white;
+    font-size: 18px;
     cursor: pointer;
 }
 
 .forgot {
     text-align: center;
     text-decoration: none;
-    font-size: 27px;
+    color: var(--text);
+    font-size: 17px;
     font-weight: 500;
-    margin-top: 18px;
+    margin-top: 5px;
 }
 
-
-/* =========================
-   EXTRA OPTIONS
-========================= */
+/* Extra buttons */
 
 .extra-options {
-    width: 100%;
-    margin-top: 180px;
+    margin-top: 90px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
 }
 
 .facebook-button {
+    height: 43px;
     width: 100%;
-    height: 55px;
     border: none;
-    border-radius: 40px;
+    border-radius: 30px;
     background: var(--soft);
     color: var(--text);
-    font-size: 16px;
+    font-size: 13px;
     cursor: pointer;
 }
 
@@ -203,13 +164,13 @@ a {
 }
 
 .create-button {
+    height: 52px;
     width: 100%;
-    height: 87px;
-    border: 2px solid var(--outline);
-    border-radius: 50px;
+    border: 1.5px solid var(--outline);
+    border-radius: 30px;
     background: transparent;
     color: var(--outline);
-    font-size: 25px;
+    font-size: 16px;
     font-weight: 600;
     cursor: pointer;
 }
@@ -217,35 +178,21 @@ a {
 .meta {
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap: 5px;
-    margin-top: 25px;
-    font-size: 29px;
+    margin-top: 13px;
 }
 
-.meta-symbol {
-    font-size: 45px;
-    font-weight: bold;
-    line-height: 1;
-    color: var(--outline);
+.meta-logo {
+    width: 85px;
+    height: 30px;
+    object-fit: contain;
 }
 
-.demo-note {
-    text-align: center;
-    font-size: 10px;
-    color: var(--secondary);
-    margin-top: 30px;
-}
-
-
-/* =========================
-   FOOTER
-========================= */
+/* Footer */
 
 .footer {
     width: 100%;
     margin-top: auto;
-    padding: 25px 15px 35px;
+    padding: 18px 12px 25px;
     border-top: 1px solid var(--footer-border);
     text-align: center;
     color: var(--secondary);
@@ -255,56 +202,26 @@ a {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 12px;
 }
 
 .footer nav a {
+    color: var(--secondary);
+    font-size: 10px;
     text-decoration: none;
-    font-size: 11px;
 }
 
-.copyright {
-    margin-top: 20px;
-    font-size: 11px;
+.footer p {
+    margin-top: 13px;
+    font-size: 10px;
 }
 
+/* Desktop */
 
-/* =========================
-   TABLET
-========================= */
-
-@media (min-width: 600px) and (max-width: 899px) {
-
-    .login-section {
-        max-width: 430px;
-        margin-top: 100px;
-    }
-
-    .login-form input {
-        height: 85px;
-        font-size: 18px;
-    }
-
-    .login-button {
-        height: 65px;
-        font-size: 23px;
-    }
-
-    .extra-options {
-        margin-top: 100px;
-    }
-
-}
-
-
-/* =========================
-   DESKTOP
-========================= */
-
-@media (min-width: 900px) {
+@media (min-width: 768px) {
 
     .header {
-        height: 150px;
+        height: 115px;
         border-bottom: 1px solid var(--footer-border);
     }
 
@@ -312,194 +229,122 @@ a {
         display: none;
     }
 
-    .logo {
-        width: 48px;
-        height: 48px;
-        margin-top: 38px;
+    .instagram-logo {
+        width: 43px;
+        height: 43px;
+        margin-top: 30px;
     }
 
     .login-section {
-        width: 100%;
-        max-width: 450px;
-        margin-top: 0;
-        padding: 0 30px;
-        display: flex;
-        flex-direction: column;
+        margin-top: 100px;
+        max-width: 390px;
     }
 
     .desktop-heading {
         display: block;
-        font-size: 15px;
-        font-weight: 600;
-        margin-bottom: 22px;
     }
 
     .login-form {
-        gap: 10px;
+        gap: 9px;
     }
 
     .login-form input {
-        height: 55px;
-        border-radius: 12px;
-        padding: 0 12px;
+        height: 48px;
+        border-radius: 10px;
         font-size: 13px;
     }
 
     .login-button {
-        height: 45px;
+        height: 40px;
         font-size: 14px;
-        margin-top: 7px;
+        margin-top: 5px;
     }
 
     .forgot {
         font-size: 13px;
-        margin-top: 8px;
+        margin-top: 7px;
     }
 
     .extra-options {
-        margin-top: 45px;
-        gap: 10px;
+        margin-top: 38px;
     }
 
     .facebook-button {
+        height: 38px;
+    }
+
+    .create-button {
         height: 40px;
         font-size: 13px;
     }
 
-    .create-button {
-        height: 42px;
-        font-size: 13px;
-        border-width: 1px;
+    .meta-logo {
+        width: 75px;
+        height: 25px;
     }
-
-    .meta {
-        font-size: 15px;
-        margin-top: 12px;
-    }
-
-    .meta-symbol {
-        font-size: 24px;
-    }
-
-    .demo-note {
-        margin-top: 15px;
-    }
-
-    .footer {
-        padding: 20px;
-    }
-
 }
 
-
-/* =========================
-   LARGE DESKTOP / TV / CONSOLE
-========================= */
+/* Large desktop and console */
 
 @media (min-width: 1400px) {
-
-    .header {
-        height: 180px;
-    }
-
-    .logo {
-        width: 55px;
-        height: 55px;
-        margin-top: 45px;
-    }
-
     .login-section {
-        max-width: 500px;
-    }
-
-    .desktop-heading {
-        font-size: 18px;
+        max-width: 440px;
     }
 
     .login-form input {
-        height: 65px;
-        font-size: 16px;
-    }
-
-    .login-button {
-        height: 52px;
-        font-size: 17px;
-    }
-
-    .forgot {
-        font-size: 16px;
-    }
-
-    .facebook-button,
-    .create-button {
-        height: 50px;
+        height: 55px;
         font-size: 15px;
     }
 
+    .login-button {
+        height: 46px;
+        font-size: 16px;
+    }
 }
 
-
-/* =========================
-   CONSOLE / TV NAVIGATION
-========================= */
-
-@media (min-width: 900px) and (hover: none) {
-
-    button,
-    input,
-    a {
-        scroll-margin: 30px;
-    }
-
-    button:focus-visible,
-    input:focus-visible,
-    a:focus-visible {
-        outline: 3px solid var(--outline);
-        outline-offset: 4px;
-    }
-
-}
-
-
-/* =========================
-   SMALL MOBILE
-========================= */
+/* Small phones */
 
 @media (max-width: 380px) {
-
-    .login-section {
-        padding: 0 20px;
-        margin-top: 80px;
+    .instagram-logo {
+        width: 65px;
+        height: 65px;
+        margin-top: 40px;
     }
 
-    .logo {
-        width: 95px;
-        height: 95px;
-        margin-top: 65px;
+    .login-section {
+        padding: 0 18px;
+        margin-top: 55px;
     }
 
     .login-form input {
-        height: 85px;
-        font-size: 17px;
-        padding: 0 20px;
+        height: 56px;
+        font-size: 14px;
     }
 
     .login-button {
-        height: 65px;
-        font-size: 22px;
+        height: 46px;
+        font-size: 16px;
     }
 
     .forgot {
-        font-size: 21px;
+        font-size: 15px;
     }
 
     .extra-options {
-        margin-top: 120px;
+        margin-top: 65px;
     }
 
     .create-button {
-        height: 68px;
-        font-size: 19px;
+        height: 45px;
+        font-size: 14px;
     }
+}
 
+/* Keyboard navigation */
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--outline);
+    outline-offset: 3px;
 }
