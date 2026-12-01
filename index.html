@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Login UI Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <div class="language">English (US)</div>
+
+        <div class="logo">
+            <svg viewBox="0 0 100 100" fill="none">
+                <defs>
+                    <linearGradient id="ig" x1="15" y1="90" x2="85" y2="5">
+                        <stop offset="0%" stop-color="#FFD600"/>
+                        <stop offset="35%" stop-color="#FF3040"/>
+                        <stop offset="65%" stop-color="#D300C5"/>
+                        <stop offset="100%" stop-color="#7638FA"/>
+                    </linearGradient>
+                </defs>
+                <rect x="9" y="9" width="82" height="82"
+                    rx="23" stroke="url(#ig)" stroke-width="9"/>
+                <circle cx="50" cy="50" r="19"
+                    stroke="url(#ig)" stroke-width="8"/>
+                <circle cx="74" cy="27" r="5" fill="#D300C5"/>
+            </svg>
+        </div>
+
+        <div class="login-form">
+
+            <input
+                type="text"
+                placeholder="Username, email or mobile number"
+                autocomplete="off"
+            >
+
+            <input
+                type="password"
+                placeholder="Password"
+                autocomplete="new-password"
+            >
+
+            <button class="login-button" type="button">
+                Log in
+            </button>
+
+            <a class="forgot" href="#">
+                Forgot password?
+            </a>
+
+        </div>
+
+        <div class="bottom-section">
+
+            <button class="create-button" type="button">
+                Create new account
+            </button>
+
+            <div class="meta">
+                <span class="meta-symbol">∞</span>
+                <span>Meta</span>
+            </div>
+
+        </div>
+
+        <div class="demo-label">STATIC UI DEMO</div>
+
+    </main>
+
+</body>
+</html>
