@@ -352,7 +352,7 @@ a:focus-visible {
 .beta .beta-logo {
     display: block;
     width: 110px !important;
-    height: 32px !important;
+    height: 15px !important;
     max-width: 110px;
     object-fit: contain;
     flex-shrink: 0;
