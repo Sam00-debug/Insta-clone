@@ -338,3 +338,35 @@ a:focus-visible {
     outline: 2px solid var(--outline);
     outline-offset: 3px;
 }
+
+/* Demo logo sizing */
+
+.header .kilogram-logo {
+    display: block;
+    width: 30px !important;
+    height: 30px !important;
+    max-width: 30px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.beta .beta-logo {
+    display: block;
+    width: 110px !important;
+    height: 32px !important;
+    max-width: 110px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .header .kilogram-logo {
+        width: 30px !important;
+        height: 30px !important;
+    }
+
+    .beta .beta-logo {
+        width: 110px !important;
+        height: 32px !important;
+    }
+}
