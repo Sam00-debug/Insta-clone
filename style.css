@@ -343,9 +343,9 @@ a:focus-visible {
 
 .header .kilogram-logo {
     display: block;
-    width: 30px !important;
-    height: 30px !important;
-    max-width: 30px;
+    width: 50px !important;
+    height: 50px !important;
+    max-width: 50px;
     object-fit: contain;
     flex-shrink: 0;
 }
