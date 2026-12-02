@@ -67,7 +67,7 @@ button, input {
     font-size: 15px;
     color: var(--secondary);
 }
-.instagram-logo {
+.kilogram-logo {
     width: 30px;
     height: 30px;
     object-fit: contain;
@@ -160,13 +160,13 @@ button, input {
     cursor: pointer;
 }
 
-.meta {
+.beta {
     display: flex;
     justify-content: center;
     margin-top: 13px;
 }
 
-.meta-logo {
+.beta-logo {
     width: 15px;
     height: 15px;
     object-fit: contain;
@@ -214,7 +214,7 @@ button, input {
         display: none;
     }
 
-    .instagram-logo {
+    .kilogram-logo {
         width: 40px;
         height: 40px;
         margin-top: 50px;
@@ -263,7 +263,7 @@ button, input {
         font-size: 13px;
     }
 
-    .meta-logo {
+    .beta-logo {
         width: 75px;
         height: 25px;
     }
@@ -290,12 +290,12 @@ button, input {
 /* Small phones */
 
 @media (max-width: 600px) {
-    .instagram-logo {
+    .kilogram-logo {
         width: 20px;
         height: 20px;
     }
 
-    .meta-logo {
+    .beta-logo {
         width: 60px;
         height: 20px;
     }
