@@ -68,8 +68,8 @@ button, input {
     color: var(--secondary);
 }
 .instagram-logo {
-    width: 15px;
-    height: 15px;
+    width: 30px;
+    height: 30px;
     object-fit: contain;
 }
 
@@ -215,9 +215,9 @@ button, input {
     }
 
     .instagram-logo {
-        width: 20px;
-        height: 20px;
-        margin-top: 30px;
+        width: 40px;
+        height: 40px;
+        margin-top: 50px;
     }
 
     .login-section {
