@@ -360,8 +360,8 @@ a:focus-visible {
 
 @media (max-width: 600px) {
     .header .kilogram-logo {
-        width: 30px !important;
-        height: 30px !important;
+        width: 65px !important;
+        height: 65px !important;
     }
 
     .beta .beta-logo {
